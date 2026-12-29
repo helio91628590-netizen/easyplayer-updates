@@ -1,11 +1,11 @@
 {
   "easyplayer": {
-    "versionCode": 12,
-    "versionName": "2.1",
-    "apkUrl": "https://github.com/helio91628590-netizen/easyplayer-updates/releases/download/v2.1/EASYPLAYER.apk",
-    "sha256": "89a3fbbbe83878e5cdef858eef5a1de36951a4d5d0d95e6546b01ce1547907a7",
+    "versionCode": 13,
+    "versionName": "2.2",
+    "apkUrl": "https://github.com/helio91628590-netizen/easyplayer-updates/releases/download/v2.2/EASYPLAYER.apk",
+    "sha256": "5d8f16823120da269960c17dda06309940b91e508ad0818af73ec7c85d7aaec6",
     "tamanho": 23093316,
-    "changelog": "• Fotinha do avatar no canto superior direito da tela inicial\n• Atualizador pelo GitHub preparado: cole o endereço em Configurações > Atualizar",
+    "changelog": "• Atualização automática ligada de verdade, igual ao KobaCine: o app avisa sozinho ao abrir e na cartinha, sem colar endereço nem link\n• Fotinha do avatar no canto superior direito da tela inicial",
     "obrigatoria": false
   }
 }
