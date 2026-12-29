@@ -1,0 +1,11 @@
+{
+  "easyplayer": {
+    "versionCode": 12,
+    "versionName": "2.1",
+    "apkUrl": "https://github.com/helio91628590-netizen/easyplayer-updates/releases/download/v2.1/EASYPLAYER.apk",
+    "sha256": "89a3fbbbe83878e5cdef858eef5a1de36951a4d5d0d95e6546b01ce1547907a7",
+    "tamanho": 23093316,
+    "changelog": "• Fotinha do avatar no canto superior direito da tela inicial\n• Atualizador pelo GitHub preparado: cole o endereço em Configurações > Atualizar",
+    "obrigatoria": false
+  }
+}
